@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "cronicas",
+    "nome": "Crônicas",
+    "descricao": "O cotidiano de quem estuda Medicina em Niterói, visto de perto: o tatame, o supermercado, a fila do pão, a memória.",
+    "colunista": "",
+    "filtro": {"secoes": ["Crônica"]},
+    "textos": []
+  },
+  {
+    "slug": "fala-professor",
+    "nome": "Fala Professor!",
+    "descricao": "Entrevistas com docentes da Faculdade de Medicina sobre carreira, especialidades, projetos e conselhos para quem está na graduação.",
+    "colunista": "",
+    "filtro": {"secoes": ["Fala Professor"], "titulos": ["Fala Professor", "“Foi amor à primeira vista”"]},
+    "textos": []
+  },
+  {
+    "slug": "fala-aluno",
+    "nome": "Fala, Aluno!",
+    "descricao": "Estudantes da MedUFF contam suas trajetórias, projetos e opiniões.",
+    "colunista": "",
+    "filtro": {"secoes": ["Fala, Aluno!"], "titulos": ["Fala aluno"]},
+    "textos": []
+  },
+  {
+    "slug": "vida-universitaria",
+    "nome": "Vida Universitária",
+    "descricao": "Acolhimento, extensão, avaliação do MEC, hospitais universitários e o que mais acontece dentro dos muros da UFF.",
+    "colunista": "",
+    "filtro": {"secoes": ["Vida Universitária"]},
+    "textos": []
+  },
+  {
+    "slug": "resgate-historico",
+    "nome": "Resgate Histórico",
+    "descricao": "A memória da Faculdade de Medicina da UFF, do HUAP e de Niterói.",
+    "colunista": "",
+    "filtro": {"secoes": ["Resgate Histórico"]},
+    "textos": []
+  },
+  {
+    "slug": "grandes-nomes",
+    "nome": "Grandes Nomes",
+    "descricao": "Pessoas que transformaram a ciência e a medicina e nem sempre aparecem nos livros.",
+    "colunista": "",
+    "filtro": {"titulos": ["Grandes nomes"]},
+    "textos": []
+  },
+  {
+    "slug": "cultura",
+    "nome": "Cultura",
+    "descricao": "Cinema, séries, animes e música lidos com olhar crítico.",
+    "colunista": "",
+    "filtro": {"secoes": ["Cultura", "Cultura Pop"]},
+    "textos": []
+  },
+  {
+    "slug": "dose-de-curiosidade",
+    "nome": "Dose de Curiosidade",
+    "descricao": "Uma pitada de fatos intrigantes sobre o corpo humano, a medicina e o mundo.",
+    "colunista": "",
+    "filtro": {"titulos": ["Dose de curiosidade"]},
+    "textos": []
+  }
+]

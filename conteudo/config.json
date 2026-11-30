@@ -1,0 +1,40 @@
+{
+  "nome": "Ágora",
+  "slogan": "A Voz da Medicina UFF",
+  "cidade": "Niterói, RJ",
+  "instagram": {
+    "usuario": "agorameduff",
+    "url": "https://www.instagram.com/agorameduff/",
+    "posts": []
+  },
+  "youtube": {
+    "url": "https://www.youtube.com/@agorameduff",
+    "canal": "UCBEXpQ1Bnig0Ddl_87J_5vw",
+    "playlistEnvios": "UUBEXpQ1Bnig0Ddl_87J_5vw",
+    "videos": []
+  },
+  "spotify": {
+    "nome": "Ágora FM",
+    "url": "https://open.spotify.com/show/36avohBjYAZQsN0pQSGCwu",
+    "show": "36avohBjYAZQsN0pQSGCwu"
+  },
+  "pdfs": {
+    "1": "1ptvAElYEjLntSzPqHC49ppNfPUx6jBMd",
+    "2": "1phgyNA2HMtbXEqACt5sYoUMSI32Ln30J",
+    "3": "11efnUGnbPLG8xDuf-jeUjHRZcT5lHXzA",
+    "4": "1HQkkIdT9pPz00_ehPfHlvwAzPFRhNoCV",
+    "5": "1CNBU0SHK3VJkq351AzuLrEIAc7PQO-w0",
+    "6": "1E6HJw1o6f3KjcvQ8bPnH6vKD9fAqO2Lx",
+    "7": "1TUqtal7vxdf6vlE_0skABMFbxwPmuPbv",
+    "8": "10iAxOXAjpgdEo2HuIIEc2mQUqFDfulDp",
+    "9": "1bJvZSbiPQ_SmyQWZNJikHBoE-ctDRWtT",
+    "10": "1NM7g_MpHFPbVUsHLoe5a_ocGDCigdJX-"
+  },
+  "expediente": [
+    ["Editores-chefes", "Marcos Yuri Ramos, Arthur Delphino"],
+    ["Secretaria", "Cauã Almeida, Daniel Stuart"],
+    ["Redação", "Ana Clara Ribeiro, André Rocha, Danielle Jacudi, Felipe Forti, Júlia Costa, Leonardo Saad, Luan Menezes, Lucas Longo, Ludmila Bená, Miriã Pascoal, Thiago Dias"],
+    ["Revisão", "Ana Júllia Araújo, Eduarda Machado, Rafael Hora"],
+    ["Mídias", "Ana Alice Azevedo, Bruna Alves, Cristal Reis, Melissa Leal, Raphael Figueiredo, Hannah Schmidel, Verena Sarmento"]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "abertura": "O Ágora nasceu entre estudantes de Medicina da UFF durante os anos de chumbo da ditadura cívico-militar. Adormeceu, voltou por um tempo nos anos 1990 e renasceu em 2024 pelas mãos de uma nova geração, que reuniu redação, revisão, mídias e design para fazer dele, de novo, a voz da MedUFF.",
+  "marcos": [
+    {
+      "quando": "1970",
+      "titulo": "Nasce o Ágora",
+      "texto": "O jornal estudantil surge na Faculdade de Medicina da UFF nos anos de chumbo da ditadura cívico-militar brasileira. É dessa origem que vem o \"Desde 1970\" da nossa marca.",
+      "completar": "Quem fundou o jornal, como eram as primeiras edições e onde circulavam."
+    },
+    {
+      "quando": "Anos 1990",
+      "titulo": "Uma reativação provisória",
+      "texto": "Depois de anos adormecido, o Ágora volta a circular por um período por volta da década de 1990. Entre os redatores de outras gerações do jornal está o professor Roberto Fabri, docente de neuroanatomia e história e médico formado pela UFF, que anos depois ajudaria a trazê-lo de volta.",
+      "completar": "Datas, equipe e temas dessa fase."
+    },
+    {
+      "quando": "2023",
+      "titulo": "A primeira tentativa de retomada",
+      "texto": "Um grupo de estudantes liderado por Lorena Adolphsson, ex-aluna da MedUFF e ex-coordenadora geral do DABT, articulado com o professor Roberto Fabri, inicia a empreitada de reativar o jornal. O projeto ainda não sai do papel."
+    },
+    {
+      "quando": "10 de outubro de 2024",
+      "titulo": "A nova redação se reúne",
+      "texto": "Lucas Longo, que fazia parte do grupo de 2023, retoma a ideia com o professor Roberto e com o coeditor-chefe Marcos Yuri Ramos. No primeiro encontro virtual da nova equipe são definidas as colunas e a linha editorial. Pouco depois, o Instagram @agorameduff já está no ar.",
+      "citacao": "Neutro só o detergente."
+    },
+    {
+      "quando": "11 de março de 2025",
+      "titulo": "Edição 01: renasce um jornal",
+      "texto": "Sai a primeira edição da nova fase, com editorial, crônica, o \"Fala, Aluno!\", o programa MD-PhD, o Pré-Vestibular Barros Terra e a defesa do #ForaEBSERH.",
+      "link": "#edicao-1"
+    },
+    {
+      "quando": "2025",
+      "titulo": "Colunas fixas e novas vozes",
+      "texto": "Ao longo do ano surgem o \"Fala Professor!\", o Resgate Histórico, os Grandes Nomes e a Dose de Curiosidade. O jornal cobre a nota 5 da MedUFF no MEC, o Intermed e a homenagem a Wallesca, e chega ao Ágora FM no Spotify e ao canal no YouTube."
+    },
+    {
+      "quando": "Agosto de 2026",
+      "titulo": "Edição 10",
+      "texto": "A décima edição da nova fase cobre as eleições para a Reitoria da UFF em 2026, com análise da participação dos estudantes.",
+      "link": "#edicao-10"
+    }
+  ],
+  "chamado": "Você tem edições antigas, fotos ou lembranças do Ágora de outras épocas? Mande para a gente pelo Instagram @agorameduff. Queremos reconstruir essa história com quem a viveu."
+}
