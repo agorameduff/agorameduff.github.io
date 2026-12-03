@@ -222,8 +222,8 @@
 </header>
 
 <nav class="abas" role="tablist">
-  <button role="tab" data-aba="coord" aria-selected="true">Coordenações</button>
-  <button role="tab" data-aba="inst" aria-selected="false">Instâncias e Eventos</button>
+  <button role="tab" data-aba="coord" aria-selected="true">Permanência, Direitos e Bem-Estar Estudantil</button>
+  <button role="tab" data-aba="inst" aria-selected="false">Formação Médica, Organização e Articulação Política</button>
   <button role="tab" data-aba="crono" aria-selected="false">Cronômetro</button>
 </nav>
 
@@ -286,30 +286,36 @@
 <script>
 const ORIGINAIS = {
   coord: [
-    "Coordenação Geral",
-    "Coordenação de Administração e Finanças",
-    "Coordenação de Relações Estudantis",
-    "Coordenação de Formação Científica e Cultural",
-    "Coordenação de Divulgação e Mídias Sociais",
-    "Coordenação de Extensão Popular",
-    "Coordenação de Produtos",
-    "Coordenação de Patrimônio e Resgate Histórico",
-    "Coordenação de Eventos"
+    "Assistência e Permanência Estudantil",
+    "Segurança Alimentar dos Estudantes de Medicina e os Restaurantes do HUAP",
+    "Passe Livre Universitário",
+    "Negritude e Luta Antirracista no Curso de Medicina",
+    "A Luta Feminista no Curso de Medicina",
+    "Luta contra a LGBTQIAPN+fobia",
+    "Acessibilidade e Inclusão de PCDs",
+    "Acolhimento de Alunos Estrangeiros",
+    "Combate ao Assédio",
+    "Saúde Mental dos Estudantes de Medicina",
+    "Segurança de Dados e Uso de Imagem dos Alunos de Medicina",
+    "Protocolo Universitário de Emergências Climáticas"
   ],
   inst: [
-    "Estrutura do DABT",
-    "Semana de acolhimento",
-    "Conferência Curricular",
-    "Eleições Diretoria FacMed",
-    "DCE",
-    "EBSERH",
-    "Coordenação de Curso",
-    "Restaurante Universitário",
-    "Movimentos Sociais e Coletivos"
+    "Currículo e Novas DCNs",
+    "Ampliação dos Campos Práticos",
+    "Prejuízos ao Ensino Médico causados pela EBSERH",
+    "Infraestrutura do HUAP",
+    "Ligas Acadêmicas e Escassez de Espaços",
+    "Extensão Popular",
+    "Representação Estudantil",
+    "Transparência do Diretório Acadêmico com a Comunidade",
+    "Gestão e Planejamento Financeiro",
+    "Relação com CLEV e A.A.A.W.N.C.",
+    "Relação com o DCE/ADUFF/SINTUFF e Demais Sindicatos e Movimentos Sociais",
+    "Conferência Municipal de Saúde"
   ]
 };
-const NOMES = { coord: "Coordenações", inst: "Instâncias e Eventos" };
-const CHAVE = "agora-sorteador-v1";
+const NOMES = { coord: "Permanência, Direitos e Bem-Estar Estudantil", inst: "Formação Médica, Organização e Articulação Política" };
+const CHAVE = "agora-sorteador-v2";
 
 let estado = carregar();
 let aba = "coord";
@@ -332,7 +338,18 @@ function carregar() {
       return e;
     }
   } catch (_) {}
-  return novoEstado();
+  const e = novoEstado();
+  try {
+    const velho = JSON.parse(localStorage.getItem("agora-sorteador-v1"));
+    if (velho) {
+      if (velho.crono) e.crono = velho.crono;
+      if (velho.som === false) e.som = false;
+      if (velho.trocado) e.trocado = true;
+      if (e.crono.A.nome === "Lado A") e.crono.A.nome = "Maria Aragão";
+      if (e.crono.B.nome === "Lado B") e.crono.B.nome = "PRÁXIS";
+    }
+  } catch (_) {}
+  return e;
 }
 function novoCrono() {
   return { A: { nome: "Maria Aragão", total: 180 }, B: { nome: "PRÁXIS", total: 180 } };
