@@ -304,18 +304,20 @@ const ORIGINAIS = {
     "Ampliação dos Campos Práticos",
     "Prejuízos ao Ensino Médico causados pela EBSERH",
     "Infraestrutura do HUAP",
-    "Ligas Acadêmicas e Escassez de Espaços",
+    "Ligas Acadêmicas e Tripé Universitário",
+    "Uso do Espaço do Prédio da Faculdade de Medicina",
     "Extensão Popular",
     "Representação Estudantil",
     "Transparência do Diretório Acadêmico com a Comunidade",
     "Gestão e Planejamento Financeiro",
+    "Arcabouço Fiscal e Subfinanciamento da Universidade Pública",
     "Relação com CLEV e A.A.A.W.N.C.",
     "Relação com o DCE/ADUFF/SINTUFF e Demais Sindicatos e Movimentos Sociais",
-    "Conferência Municipal de Saúde"
+    "Controle Social do SUS"
   ]
 };
 const NOMES = { coord: "Permanência, Direitos e Bem-Estar Estudantil", inst: "Formação Médica, Organização e Articulação Política" };
-const CHAVE = "agora-sorteador-v2";
+const CHAVE = "agora-sorteador-v3";
 
 let estado = carregar();
 let aba = "coord";
@@ -340,7 +342,7 @@ function carregar() {
   } catch (_) {}
   const e = novoEstado();
   try {
-    const velho = JSON.parse(localStorage.getItem("agora-sorteador-v1"));
+    const velho = JSON.parse(localStorage.getItem("agora-sorteador-v2") || localStorage.getItem("agora-sorteador-v1"));
     if (velho) {
       if (velho.crono) e.crono = velho.crono;
       if (velho.som === false) e.som = false;
